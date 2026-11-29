@@ -14830,10 +14830,6 @@
                 "id": "DS - AIO"
             },
             {
-                "name": "Fatality",
-                "id": "Fatality"
-            },
-            {
                 "name": "Fx",
                 "id": "Fx",
                 "pick_rate": 0.5233,
@@ -16182,10 +16178,6 @@
                 "id": "DS - AIO",
                 "pick_rate": 0.0065,
                 "win_rate": 0.5
-            },
-            {
-                "name": "Fatality",
-                "id": "Fatality"
             },
             {
                 "name": "Fx",
