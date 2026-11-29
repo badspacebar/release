@@ -27,7 +27,7 @@
         "NG-Utility.shard": "9a24339924d40e68c2e01a724cfd8d3b",
         "KleeUtils.shard": "e3592e854deba442f84f5b398778fe24",
         "Q-Aio.shard": "72e2463166658cbae908fa020653b1df",
-        "Fx.shard": "cd92ed2d2b86b5fa4b7d648a252188ba",
+        "Fx.shard": "5c98f16b8052cf1591deaab389e93847",
         "SA_AIO.shard": "f17413e674d7f2919c5ca63781ff3e60",
         "Fatality.shard": "f6f51d45d7aef9c6155c9dab6303dcc3",
         "SP-HextechAugmentHelper.shard": "c262c6ff4c0e232f8dd7bd50437c5169",
@@ -57,5 +57,5 @@
         "XGoD Orb.shard": "2179e428cd05a401d507c4d8a86244a3"
     },
     "bot_5.dll": "6a14e0a62b0f589cd9ddabdd8b2a0741",
-    "shards.json": "ff761b69b76257b8f0bea0abfd30fba5"
+    "shards.json": "de0e82ed83183f016b90ee6ff5e1e565"
 }
