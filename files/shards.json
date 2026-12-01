@@ -1246,6 +1246,10 @@
                 "win_rate": 0.625
             },
             {
+                "name": "LoliAIO",
+                "id": "LoliAIO"
+            },
+            {
                 "name": "[BrianSharp] Successfull",
                 "id": "Brian",
                 "pick_rate": 0.0011,
@@ -1990,6 +1994,10 @@
                 "win_rate": 0.6
             },
             {
+                "name": "LoliAIO",
+                "id": "LoliAIO"
+            },
+            {
                 "name": "Pixel-AIO",
                 "id": "Pixel-AIO",
                 "pick_rate": 0.1104,
@@ -2128,6 +2136,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0053,
                 "win_rate": 0.6667
+            },
+            {
+                "name": "LoliAIO",
+                "id": "LoliAIO"
             },
             {
                 "name": "Reborn",
@@ -2898,6 +2910,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0808,
                 "win_rate": 0.6167
+            },
+            {
+                "name": "LoliAIO",
+                "id": "LoliAIO"
             },
             {
                 "name": "Pixel-AIO",
@@ -3908,6 +3924,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.2487,
                 "win_rate": 0.6771
+            },
+            {
+                "name": "LoliAIO",
+                "id": "LoliAIO"
             },
             {
                 "name": "luna-aio",
@@ -6070,6 +6090,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.001,
                 "win_rate": 1
+            },
+            {
+                "name": "LoliAIO",
+                "id": "LoliAIO"
             },
             {
                 "name": "Mage AIO",
@@ -8894,6 +8918,10 @@
                 "win_rate": 0.6415
             },
             {
+                "name": "LoliAIO",
+                "id": "LoliAIO"
+            },
+            {
                 "name": "Mage AIO",
                 "id": "Mage AIO",
                 "pick_rate": 0.0058,
@@ -11714,6 +11742,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0016,
                 "win_rate": 0
+            },
+            {
+                "name": "LoliAIO",
+                "id": "LoliAIO"
             },
             {
                 "name": "MasterAio",
