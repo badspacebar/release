@@ -41,7 +41,7 @@
         "[HGPro]AIO.shard": "881446cc15f77dcefa3d69c5d4b87d82",
         "Alexis Auth.shard": "99a8e417a099bfb8ee9e59dfa600eeef",
         "Void3.shard": "bb59d238643b41f9951bbe7c1a473c70",
-        "[Viktor]AIO.shard": "0d00719065bfcb479de5f2e186dc3882",
+        "[Viktor]AIO.shard": "1d06a8259cc25ae9460baac29bf0b022",
         "MasterActivator.shard": "395e52c8c6a7df9824a67cc659b5542c",
         "FxActivator.shard": "885f5359c2fd84b0868dd5b9bc0cc103",
         "[BrianSharp] Successfull.shard": "e4668068e8c96fc0300a20572533560d",
@@ -57,5 +57,5 @@
         "XGoD Orb.shard": "2179e428cd05a401d507c4d8a86244a3"
     },
     "bot_5.dll": "6a14e0a62b0f589cd9ddabdd8b2a0741",
-    "shards.json": "de0e82ed83183f016b90ee6ff5e1e565"
+    "shards.json": "0bb1be7d31ce9356a7565f5d8c1bc53f"
 }
