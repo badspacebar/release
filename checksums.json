@@ -33,7 +33,7 @@
         "SP-HextechAugmentHelper.shard": "ab81333d56ed1e3e613393fbf22aa661",
         "AXAIO.shard": "3226efd64d26a508880f79cdf321acd3",
         "Alexis AIO .shard": "f2de2a5b6628121ee30746114da899cb",
-        "Kisrs_AIO.shard": "7bf44d08a4bd8e9150ef4ee2b384991c",
+        "Kisrs_AIO.shard": "3e7b0a7531001c17581a04660a6af08a",
         "[BrianSharp] Activator.shard": "de31a722e8f0eee324025fddd3e4f8f1",
         "Reborn.shard": "94558c35a07226d3448c33dce19bdfac",
         "DanZAIO.shard": "b747045d46986d03f1e0a874cfe140e1",
@@ -57,5 +57,5 @@
         "XGoD Orb.shard": "2b2b21ab10da9c25cd74f81490a5b58e"
     },
     "bot_5.dll": "6a14e0a62b0f589cd9ddabdd8b2a0741",
-    "shards.json": "4a0f07e87ce55c37bb25e0cc386a4534"
+    "shards.json": "e26243ecc41dda08fdd73a9d7fb9cd0d"
 }
