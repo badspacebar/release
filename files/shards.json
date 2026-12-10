@@ -11310,6 +11310,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "Reborn",
+                "id": "Reborn"
+            },
+            {
                 "name": "SA_AIO",
                 "id": "SA_AIOCN",
                 "pick_rate": 0.0108,
