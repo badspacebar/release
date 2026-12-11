@@ -3446,6 +3446,10 @@
                 "win_rate": 0.5909
             },
             {
+                "name": "Fatality",
+                "id": "Fatality"
+            },
+            {
                 "name": "Fx",
                 "id": "Fx",
                 "pick_rate": 0.1115,
