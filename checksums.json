@@ -43,7 +43,6 @@
         "[HGVip]AIO.shard": "619bcdfabbd5a0e1b258b37920ee0e68",
         "[HGPro]AIO.shard": "881446cc15f77dcefa3d69c5d4b87d82",
         "Alexis Auth.shard": "99a8e417a099bfb8ee9e59dfa600eeef",
-        "oblivion_evade_helper.shard": "4b55e049ed8b1e71dbc3961bd6c1371b",
         "Void3.shard": "bb59d238643b41f9951bbe7c1a473c70",
         "[Viktor]AIO.shard": "bc6ff674f23081bc5bc7da5ba6a086d6",
         "MasterActivator.shard": "463b8bbd287eec1d0272d6ee53c5be86",
@@ -61,5 +60,5 @@
         "XGoD Orb.shard": "2b2b21ab10da9c25cd74f81490a5b58e"
     },
     "bot_5.dll": "16c891d39deb3e2fbf9a3de585dd2946",
-    "shards.json": "ffb1d46f5748d85ec73f3f9f8a4567c1"
+    "shards.json": "a4d2fa7ddcbafa0978422961ba9d4a73"
 }
