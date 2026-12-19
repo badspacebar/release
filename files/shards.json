@@ -46,6 +46,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Mage AIO",
                 "id": "Mage AIO",
                 "pick_rate": 0.0349,
@@ -122,6 +126,10 @@
                 "win_rate": 0.6114
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.2724,
@@ -184,6 +192,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0022,
                 "win_rate": 0.3333
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Pixel-AIO",
@@ -268,6 +280,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0781,
                 "win_rate": 0.6784
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -374,6 +390,10 @@
                 "win_rate": 0.6733
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0005,
@@ -454,6 +474,10 @@
                 "win_rate": 0.6675
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0563,
@@ -520,6 +544,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Reborn",
                 "id": "Reborn",
                 "pick_rate": 0.0022,
@@ -574,6 +602,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -656,6 +688,10 @@
                 "win_rate": 0.5263
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -710,6 +746,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0024,
                 "win_rate": 0.3333
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -790,6 +830,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0081,
                 "win_rate": 0.4828
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -888,6 +932,10 @@
                 "id": "Klee_AIO",
                 "pick_rate": 0.0417,
                 "win_rate": 0.7322
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -1014,6 +1062,10 @@
                 "win_rate": 0.7455
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0007,
@@ -1136,6 +1188,10 @@
                 "win_rate": 0.5661
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0133,
@@ -1234,6 +1290,10 @@
                 "win_rate": 0.6025
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0106,
@@ -1310,6 +1370,10 @@
                 "win_rate": 0.625
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -1358,6 +1422,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.2546,
                 "win_rate": 0.6111
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "[BrianSharp] Successfull",
@@ -1414,6 +1482,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.4912,
                 "win_rate": 0.6463
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -1506,6 +1578,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0027,
                 "win_rate": 0.4524
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "LoliAIO",
@@ -1610,6 +1686,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0056,
                 "win_rate": 0.7059
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -1734,6 +1814,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0192,
                 "win_rate": 0.6167
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -1888,6 +1972,10 @@
                 "win_rate": 0.6226
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -2008,6 +2096,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Mage AIO",
                 "id": "Mage AIO",
                 "pick_rate": 0.0446,
@@ -2090,6 +2182,10 @@
                 "win_rate": 0.6
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -2160,6 +2256,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.1954,
                 "win_rate": 0.5522
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -2246,6 +2346,10 @@
                 "win_rate": 0.6667
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -2306,6 +2410,10 @@
                 "win_rate": 0.6044
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Reborn",
                 "id": "Reborn",
                 "pick_rate": 0.092,
@@ -2350,6 +2458,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0036,
                 "win_rate": 0.7143
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -2456,6 +2568,10 @@
                 "win_rate": 0.5679
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0005,
@@ -2548,6 +2664,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.1008,
                 "win_rate": 0.6053
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Q-Aio",
@@ -2654,6 +2774,10 @@
                 "win_rate": 0.7037
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0433,
@@ -2716,6 +2840,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0021,
                 "win_rate": 1
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "SA_AIO",
@@ -2798,6 +2926,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0169,
                 "win_rate": 0.6453
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Mage AIO",
@@ -2942,6 +3074,10 @@
                 "win_rate": 0.6503
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -3056,6 +3192,10 @@
                 "win_rate": 0.6167
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -3128,6 +3268,10 @@
                 "win_rate": 0.6667
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Reborn",
                 "id": "Reborn",
                 "pick_rate": 0.0024,
@@ -3188,6 +3332,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.03,
                 "win_rate": 0.5274
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -3294,6 +3442,10 @@
                 "win_rate": 0.7627
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0743,
@@ -3390,6 +3542,10 @@
                 "win_rate": 0.56
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0007,
@@ -3482,6 +3638,10 @@
                 "win_rate": 0.4574
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.3921,
@@ -3560,6 +3720,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.019,
                 "win_rate": 0.5852
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Pixel-AIO",
@@ -3644,6 +3808,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0053,
                 "win_rate": 0.566
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "LoliAIO",
@@ -3738,6 +3906,10 @@
                 "win_rate": 0.4815
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "[BrianSharp] Successfull",
                 "id": "Brian",
                 "pick_rate": 0.0098,
@@ -3804,6 +3976,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Pixel-AIO",
@@ -3884,6 +4060,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0021,
                 "win_rate": 0.6154
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Mage AIO",
@@ -3990,6 +4170,10 @@
                 "id": "Klee_AIO",
                 "pick_rate": 0.0051,
                 "win_rate": 0.6761
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -4126,6 +4310,10 @@
                 "win_rate": 0.6771
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -4222,6 +4410,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.131,
@@ -4314,6 +4506,10 @@
                 "win_rate": 0.7647
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0078,
@@ -4404,6 +4600,10 @@
                 "win_rate": 0.5524
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0343,
@@ -4462,6 +4662,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0399,
                 "win_rate": 0.5238
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "[BrianSharp] Successfull",
@@ -4524,6 +4728,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0601,
                 "win_rate": 0.6271
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -4624,6 +4832,10 @@
                 "win_rate": 0.6212
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0244,
@@ -4708,6 +4920,10 @@
                 "win_rate": 0.449
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -4770,6 +4986,10 @@
                 "win_rate": 0.6667
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0951,
@@ -4818,6 +5038,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Pixel-AIO",
@@ -4874,6 +5098,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Reborn",
                 "id": "Reborn",
                 "pick_rate": 0.0361,
@@ -4928,6 +5156,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -5054,6 +5286,10 @@
                 "win_rate": 0.5857
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0003,
@@ -5140,6 +5376,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0129,
@@ -5220,6 +5460,10 @@
                 "win_rate": 0.6004
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Pixel-AIO",
                 "id": "Pixel-AIO",
                 "pick_rate": 0.0734,
@@ -5276,6 +5520,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0111,
                 "win_rate": 0.6667
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "SA_AIO",
@@ -5370,6 +5618,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.013,
                 "win_rate": 0.5648
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -5504,6 +5756,10 @@
                 "win_rate": 0.6165
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Reborn",
                 "id": "Reborn",
                 "pick_rate": 0.0148,
@@ -5558,6 +5814,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -5652,6 +5912,10 @@
                 "win_rate": 0.6678
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0005,
@@ -5716,6 +5980,10 @@
                 "win_rate": 0.5385
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.1132,
@@ -5774,6 +6042,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -5864,6 +6136,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0289,
                 "win_rate": 0.6122
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -5992,6 +6268,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0012,
                 "win_rate": 0.4706
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "LoliAIO",
@@ -6140,6 +6420,10 @@
                 "win_rate": 0.7352
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0004,
@@ -6232,6 +6516,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0289,
                 "win_rate": 0.5674
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -6332,6 +6620,10 @@
                 "win_rate": 0.7143
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.1112,
@@ -6406,6 +6698,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.001,
                 "win_rate": 1
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "LoliAIO",
@@ -6546,6 +6842,10 @@
                 "win_rate": 0.7052
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0001,
@@ -6656,6 +6956,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Pixel-AIO",
                 "id": "Pixel-AIO",
                 "pick_rate": 0.007,
@@ -6760,6 +7064,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0018,
                 "win_rate": 0.5714
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "LoliAIO",
@@ -6882,6 +7190,10 @@
                 "win_rate": 0.5747
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -6992,6 +7304,10 @@
                 "win_rate": 0.6065
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0853,
@@ -7052,6 +7368,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0027,
                 "win_rate": 0.6667
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -7158,6 +7478,10 @@
                 "win_rate": 0.5529
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -7260,6 +7584,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0016,
                 "win_rate": 0.6667
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -7440,6 +7768,10 @@
                 "win_rate": 0.3182
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0015,
@@ -7532,6 +7864,10 @@
                 "win_rate": 0.3913
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.1204,
@@ -7598,6 +7934,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "LoliAIO",
@@ -7700,6 +8040,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -7826,6 +8170,10 @@
                 "win_rate": 0.5781
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0003,
@@ -7938,6 +8286,10 @@
                 "win_rate": 0.4881
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.074,
@@ -8024,6 +8376,10 @@
                 "win_rate": 0.6296
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0043,
@@ -8096,6 +8452,10 @@
                 "id": "Klee_AIO",
                 "pick_rate": 0.0148,
                 "win_rate": 0.587
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -8208,6 +8568,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0175,
                 "win_rate": 0.6065
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -8350,6 +8714,10 @@
                 "win_rate": 0.7329
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -8454,6 +8822,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0517,
                 "win_rate": 0.7327
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "LoliAIO",
@@ -8590,6 +8962,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0095,
@@ -8670,6 +9046,10 @@
                 "win_rate": 0.5867
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.076,
@@ -8744,6 +9124,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.017,
@@ -8810,6 +9194,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.6493,
                 "win_rate": 0.5291
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Pixel-AIO",
@@ -8890,6 +9278,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.1019,
                 "win_rate": 0.647
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -9034,6 +9426,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.1111,
@@ -9138,6 +9534,10 @@
                 "win_rate": 0.6538
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0923,
@@ -9202,6 +9602,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.1254,
                 "win_rate": 0.6051
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -9296,6 +9700,10 @@
                 "win_rate": 0.6337
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0776,
@@ -9364,6 +9772,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0514,
                 "win_rate": 0.6415
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "LoliAIO",
@@ -9458,6 +9870,10 @@
                 "win_rate": 0.6048
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0104,
@@ -9544,6 +9960,10 @@
                 "win_rate": 0.6424
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.5185,
@@ -9622,6 +10042,10 @@
                 "win_rate": 0.5758
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0013,
@@ -9688,6 +10112,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Mage AIO",
@@ -9816,6 +10244,10 @@
                 "win_rate": 0.7166
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0003,
@@ -9902,6 +10334,10 @@
                 "id": "Klee_AIO",
                 "pick_rate": 0.0159,
                 "win_rate": 0.6364
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -10070,6 +10506,10 @@
                 "win_rate": 0.5736
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0168,
@@ -10138,6 +10578,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Reborn",
                 "id": "Reborn",
                 "pick_rate": 0.0047,
@@ -10198,6 +10642,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -10266,6 +10714,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -10340,6 +10792,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -10428,6 +10884,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0002,
@@ -10506,6 +10966,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -10600,6 +11064,10 @@
                 "win_rate": 0.5797
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0052,
@@ -10688,6 +11156,10 @@
                 "win_rate": 0.6165
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0801,
@@ -10760,6 +11232,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.3194,
                 "win_rate": 0.5169
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "[BrianSharp] Successfull",
@@ -10866,6 +11342,10 @@
                 "win_rate": 0.4762
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Pixel-AIO",
                 "id": "Pixel-AIO",
                 "pick_rate": 0.058,
@@ -10948,6 +11428,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Pixel-AIO",
                 "id": "Pixel-AIO",
                 "pick_rate": 0.0041,
@@ -11008,6 +11492,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0084,
                 "win_rate": 0.5
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -11090,6 +11578,10 @@
                 "win_rate": 0.4868
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.6729,
@@ -11168,6 +11660,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.1375,
                 "win_rate": 0.6316
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -11288,6 +11784,10 @@
                 "win_rate": 0.6265
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.0002,
@@ -11394,6 +11894,10 @@
                 "win_rate": 0.566
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Reborn",
                 "id": "Reborn",
                 "pick_rate": 0.0005,
@@ -11478,6 +11982,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0049,
                 "win_rate": 0.6154
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -11616,6 +12124,10 @@
                 "win_rate": 0.528
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.035,
@@ -11722,6 +12234,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Pixel-AIO",
                 "id": "Pixel-AIO",
                 "pick_rate": 0.0088,
@@ -11800,6 +12316,10 @@
                 "win_rate": 0.6471
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Pixel-AIO",
                 "id": "Pixel-AIO",
                 "pick_rate": 0.0026,
@@ -11842,6 +12362,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Reborn",
@@ -11896,6 +12420,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Reborn",
@@ -11996,6 +12524,10 @@
                 "win_rate": 0.6773
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Mage AIO",
                 "id": "Mage AIO",
                 "pick_rate": 0.0001,
@@ -12086,6 +12618,10 @@
                 "id": "Klee_AIO",
                 "pick_rate": 0.0639,
                 "win_rate": 0.551
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -12206,6 +12742,10 @@
                 "win_rate": 0.7576
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -12298,6 +12838,10 @@
                 "win_rate": 0.3333
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Reborn",
                 "id": "Reborn",
                 "pick_rate": 0.0041,
@@ -12354,6 +12898,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0016,
                 "win_rate": 0
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "LoliAIO",
@@ -12460,6 +13008,10 @@
                 "win_rate": 0.6479
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0259,
@@ -12540,6 +13092,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0.001,
@@ -12612,6 +13168,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -12714,6 +13274,10 @@
                 "win_rate": 0.621
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0063,
@@ -12788,6 +13352,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Reborn",
                 "id": "Reborn"
             },
@@ -12858,6 +13426,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0036,
                 "win_rate": 0.3684
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -12938,6 +13510,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -13050,6 +13626,10 @@
                 "win_rate": 0.6216
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.1104,
@@ -13122,6 +13702,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -13230,6 +13814,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0164,
                 "win_rate": 0.6087
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -13362,6 +13950,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.005,
@@ -13460,6 +14052,10 @@
                 "win_rate": 0.6087
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0866,
@@ -13552,6 +14148,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0325,
                 "win_rate": 0.6493
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -13690,6 +14290,10 @@
                 "win_rate": 0.6386
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0133,
@@ -13794,6 +14398,10 @@
                 "win_rate": 0.6
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Pixel-AIO",
                 "id": "Pixel-AIO",
                 "pick_rate": 0.0384,
@@ -13862,6 +14470,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0802,
                 "win_rate": 0.4675
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "[BrianSharp] Successfull",
@@ -13976,6 +14588,10 @@
                 "win_rate": 0.6379
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -14076,6 +14692,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "[BrianSharp] Successfull",
                 "id": "Brian",
                 "pick_rate": 0.0133,
@@ -14144,6 +14764,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.1272,
@@ -14210,6 +14834,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Pixel-AIO",
@@ -14334,6 +14962,10 @@
                 "win_rate": 0.7778
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "luna-aio",
                 "id": "~ LunaAIO",
                 "pick_rate": 0,
@@ -14404,6 +15036,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -14500,6 +15136,10 @@
                 "win_rate": 0.6806
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Pixel-AIO",
                 "id": "Pixel-AIO",
                 "pick_rate": 0.1102,
@@ -14566,6 +15206,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0238,
                 "win_rate": 0.5678
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "luna-aio",
@@ -14702,6 +15346,10 @@
                 "win_rate": 0.7067
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -14828,6 +15476,10 @@
                 "win_rate": 0.5172
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Reborn",
                 "id": "Reborn",
                 "pick_rate": 0.0153,
@@ -14896,6 +15548,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0007,
                 "win_rate": 0.6
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -14988,6 +15644,10 @@
                 "id": "Kisrs_AIO"
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Q-Aio",
                 "id": "Q_Aio",
                 "pick_rate": 0.0167,
@@ -15042,6 +15702,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0726,
                 "win_rate": 0.6531
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -15124,6 +15788,10 @@
                 "win_rate": 0.6152
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "LoliAIO",
                 "id": "LoliAIO"
             },
@@ -15188,6 +15856,10 @@
                 "id": "KorniAIOMeow",
                 "pick_rate": 0.0334,
                 "win_rate": 0.5231
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -15290,6 +15962,10 @@
                 "win_rate": 0.5385
             },
             {
+                "name": "lb-aio",
+                "id": "lb_aio"
+            },
+            {
                 "name": "Pixel-AIO",
                 "id": "Pixel-AIO",
                 "pick_rate": 0.0938,
@@ -15344,6 +16020,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "Pixel-AIO",
@@ -15418,6 +16098,10 @@
                 "id": "Klee_AIO",
                 "pick_rate": 0.0043,
                 "win_rate": 0.6571
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -15498,6 +16182,10 @@
             {
                 "name": "Kisrs_AIO",
                 "id": "Kisrs_AIO"
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
@@ -15584,6 +16272,10 @@
                 "id": "Kisrs_AIO",
                 "pick_rate": 0.0007,
                 "win_rate": 0.5
+            },
+            {
+                "name": "lb-aio",
+                "id": "lb_aio"
             },
             {
                 "name": "MasterAio",
