@@ -5174,6 +5174,10 @@
                 "win_rate": 0.6438
             },
             {
+                "name": "Reborn",
+                "id": "Reborn"
+            },
+            {
                 "name": "ws",
                 "id": "WS",
                 "pick_rate": 0.0015,
