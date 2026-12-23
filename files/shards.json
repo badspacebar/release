@@ -608,6 +608,10 @@
                 "id": "lb_aio"
             },
             {
+                "name": "LoliAIO",
+                "id": "LoliAIO"
+            },
+            {
                 "name": "MasterAio",
                 "id": "MasterAio",
                 "pick_rate": 0.0867,
@@ -936,6 +940,10 @@
             {
                 "name": "lb-aio",
                 "id": "lb_aio"
+            },
+            {
+                "name": "LoliAIO",
+                "id": "LoliAIO"
             },
             {
                 "name": "luna-aio",
@@ -6848,6 +6856,10 @@
             {
                 "name": "lb-aio",
                 "id": "lb_aio"
+            },
+            {
+                "name": "LoliAIO",
+                "id": "LoliAIO"
             },
             {
                 "name": "luna-aio",
