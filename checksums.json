@@ -53,7 +53,7 @@
         "Custom Permashow.shard": "a8ae30b95f3a8580dc70fe3887b0e429",
         "MasterAio.shard": "9fb471cf47f4c24ac1c781cca083a168",
         "Kiri AIO.shard": "5b3295688e3f5a9399b95c76ce7cf401",
-        "DemonAIO.shard": "8e437a8bcb33f796bdb7639a750c587c",
+        "DemonAIO.shard": "9743a142f728c9a955052ba32e769e42",
         "EzAIO.shard": "8ddd9b9c1ef933eb7429f8e3c6dcbba2",
         "MasterOrbwalker.shard": "ad0b619ee8bb85897ccfb639abe43f84",
         "FxTools.shard": "3b6c94be57ac40d479fc680c204e2a3c",
@@ -61,5 +61,5 @@
         "XGoD Orb.shard": "2b2b21ab10da9c25cd74f81490a5b58e"
     },
     "bot_5.dll": "cde43cb612b5bad66066304dff4478de",
-    "shards.json": "d8821e2abefcb31a1eef9df4811fe7c0"
+    "shards.json": "b4ee9abaf63d190edecd57208f9bf371"
 }
