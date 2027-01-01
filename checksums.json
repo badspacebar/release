@@ -47,7 +47,7 @@
         "[Viktor]AIO.shard": "0cc815c2e3f8742a1509cc80bab9f493",
         "MasterActivator.shard": "e85ac7fe3bc418089949a9146fde9655",
         "FxActivator.shard": "027e1a382fc7813743315f5886d85df3",
-        "[BrianSharp] Successfull.shard": "39564237d464a8e528fe1066e3d6fe94",
+        "[BrianSharp] Successfull.shard": "4903e9ad75452892111e0bab65483586",
         "ArcherAIO.shard": "97ef514ee91b4e2e1f16e8e7fc7b65a6",
         "Mage AIO.shard": "a66416392793c455e25e755598f3a90f",
         "Custom Permashow.shard": "a8ae30b95f3a8580dc70fe3887b0e429",
@@ -61,5 +61,5 @@
         "XGoD Orb.shard": "2b2b21ab10da9c25cd74f81490a5b58e"
     },
     "bot_5.dll": "cde43cb612b5bad66066304dff4478de",
-    "shards.json": "cd8701da3ad52b78b6c777e0cb045c95"
+    "shards.json": "60d47cd118a63b80b66a5fad54422e64"
 }
