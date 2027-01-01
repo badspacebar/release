@@ -1,7 +1,7 @@
 {
     "shards": {
         "[Viktor]Evade.shard": "24837e9068ac6088ae5f4fb66ca10b96",
-        "NG-AIO.shard": "cde88a9f5939de316080d22ffec93c16",
+        "NG-AIO.shard": "585e3ec4cf60e661149152228efc2b08",
         "Pixel-AIO.shard": "7eafc0865d4779ec66634bdcf015cb50",
         "lb-aio.shard": "73e00c051b5738c85c1b186b2ee4520c",
         "[Viktor]Utility.shard": "cd7c6357931e61bc81ae7bfeb9c92165",
@@ -61,5 +61,5 @@
         "XGoD Orb.shard": "2b2b21ab10da9c25cd74f81490a5b58e"
     },
     "bot_5.dll": "cde43cb612b5bad66066304dff4478de",
-    "shards.json": "b4ee9abaf63d190edecd57208f9bf371"
+    "shards.json": "cd8701da3ad52b78b6c777e0cb045c95"
 }
